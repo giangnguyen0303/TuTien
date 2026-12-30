@@ -1,0 +1,19 @@
+{
+  "players": [
+    {
+      "id": "seed_vuong_lam_so",
+      "name": "Tiểu Thiết Trụ (Hằng Nhạc)",
+      "raceId": "pham_nhan",
+      "raceName": "Phàm Nhân Tộc",
+      "realmName": "Ngưng Khí Tầng 15",
+      "realmIndex": 15,
+      "power": 1850,
+      "breakdown": { "realm": 1100, "body": 180, "dao": 120, "artifact": 240, "opportunity": 110, "alchemy": 60, "combat": 40 },
+      "artifactTop": "Thiên Nghịch Châu (Vỡ)",
+      "daoTop": "Chưa ngộ",
+      "mode": "standard",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    }
+  ],
+  "saves": {}
+}
